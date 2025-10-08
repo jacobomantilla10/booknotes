@@ -1,0 +1,13 @@
+<%- include("partials/header.ejs") %>
+    <form method="post" action="/new">
+      <label for="title">Book Title:</label>
+      <input type="text" name="title" required/>
+      <label for="rating">Rating:</label>
+      <input type="text" name="rating" required />
+      <label for="notes">Notes:</label>
+      <textarea name="notes" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
+<%- include("partials/footer.ejs") %>

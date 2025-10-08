@@ -1,0 +1,23 @@
+<%- include("partials/header.ejs") %>
+    <div class="edit-form">
+        <form class="edit-form-contents" method="post" action=<%= "/edit/" + id%>>
+            <div class="edit-book-cover">
+                <img src="<%= cover %>" />
+            </div>
+            <div class="edit-fields">
+                <h3><b><%= title %> - <%= author %></b></h3>
+                <div class="edit-rating-field">
+                    <label for="rating">Rating:</label>
+                    <input class="edit-rating" type="text" name="rating" value='<%= rating %>' required />
+                </div>
+                <div class="edit-notes-field">
+                    <label for="notes">Notes:</label>
+                    <textarea class="edit-notes" name="notes" required><%= notes %></textarea>
+                </div>
+                <button type="submit" class="submit-button">Submit</button>
+            </div>
+        </form>
+    </div>
+  </body>
+</html>
+<%- include("partials/footer.ejs") %>

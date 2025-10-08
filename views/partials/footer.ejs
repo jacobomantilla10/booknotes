@@ -1,0 +1,14 @@
+            <footer>
+            <p>Copyright 2025</p>
+            </footer>
+        </div>  
+    </body>
+    <script>
+        let select = document.getElementById('sort-order');
+
+        select.addEventListener('change', function(e) {
+            let selectedOption = e.target.options[e.target.selectedIndex];
+            console.log("Selected option: ", selectedOption);
+        })
+    </script>
+</html>

@@ -1,0 +1,174 @@
+body {
+  background-color: #ffffff;
+  color: #231900;
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-size: 25px;
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+.header-title {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 50px;
+}
+
+.name-title {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 65px;
+}
+
+.book-item {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  width: 60%;
+}
+
+.book-list {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.book-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.book-buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.edit-button, .submit-button {
+  width: 60px;
+  height: 30px;
+  border-radius: 0;
+  background-color: #ffcc00;
+  color: #231900;
+  border: none;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.add-button {
+  width: 90px;
+  height: 30px;
+  border-radius: 0;
+  background-color: #ffcc00;
+  color: #231900;
+  border: none;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete-button {
+  width: 60px;
+  height: 30px;
+  border-radius: 0;
+  background-color: #231900;
+  color: #ffffff;
+  border: none;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+  height: 16px;
+  width: 16px;
+}
+
+.delete-button,
+.add-button,
+.edit-button,
+.submit-button {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.delete-button:hover,
+.add-button:hover,
+.edit-button:hover,
+.submit-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.edit-form {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.edit-form-contents {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  width: 100%;
+}
+
+.edit-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: flex-start;
+    flex-grow: 1;
+}
+
+.edit-rating-field {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.edit-notes-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+h3 {
+    margin: 0 0 0 0;
+}
+
+.edit-rating {
+  width: 30px;
+}
+
+.edit-notes {
+    max-width: 680px;
+    height: 150px;
+}
+
+
