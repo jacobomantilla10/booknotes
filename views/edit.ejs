@@ -1,27 +1,25 @@
 <%- include("partials/header.ejs") %>
-    <hr>
-    <div class="edit-form">
-        <form class="edit-form-contents" method="post" action=<%= "/edit/" + id%>>
-            <div class="edit-book-cover">
-                <img src="<%= cover %>" />
+<hr>
+<div class="edit-form">
+    <form class="edit-form-contents" method="post" action=<%= "/edit/" + id%>>
+        <div class="edit-book-cover">
+            <img src="<%= cover %>" />
+        </div>
+        <div class="edit-fields">
+            <h3><b><%= title %> - <%= author %></b></h3>
+            <div class="edit-rating-field">
+                <label for="rating">Rating:</label>
+                <input class="edit-rating" type="text" name="rating" value='<%= rating %>' required />
             </div>
-            <div class="edit-fields">
-                <h3><b><%= title %> - <%= author %></b></h3>
-                <div class="edit-rating-field">
-                    <label for="rating">Rating:</label>
-                    <input class="edit-rating" type="text" name="rating" value='<%= rating %>' required />
-                </div>
-                <div class="edit-notes-field">
-                    <!-- <label for="notes">Notes:</label> -->
-                    <textarea class="edit-notes" name="notes" required><%= notes %></textarea>
-                </div>
-                <div class="edit-buttons">
-                    <button type="submit" class="submit-button">Submit</button>
-                    <a href="/"><button class="submit-button">Home</button></a>
-                </div>
+            <div class="edit-notes-field">
+                <!-- <label for="notes">Notes:</label> -->
+                <textarea class="edit-notes" name="notes" required><%= notes %></textarea>
             </div>
-        </form>
-    </div>
-  </body>
-</html>
+            <div class="edit-buttons">
+                <button type="submit" class="submit-button">Submit</button>
+                <a href="/"><button class="submit-button">Home</button></a>
+            </div>
+        </div>
+    </form>
+</div>
 <%- include("partials/footer.ejs") %>
