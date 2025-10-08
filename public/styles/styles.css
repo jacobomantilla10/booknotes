@@ -8,14 +8,17 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  margin-right: 0px;
+  margin-left: 0px;
+  margin-bottom: 0px;
 }
 
-.container {
+.container, .header {
   display: flex;
   flex-direction: column;
   width: 70%;
   justify-content: flex-start;
-  gap: 20px;
+  gap: 25px;
 }
 
 .header-title {
@@ -24,6 +27,8 @@ body {
   font-weight: 700;
   font-style: bold;
   font-size: 50px;
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 .name-title {
@@ -32,6 +37,11 @@ body {
   font-weight: 700;
   font-style: bold;
   font-size: 65px;
+  margin-bottom: 0;
+}
+
+.header-blurb {
+    margin: 0;
 }
 
 .book-item {
@@ -63,7 +73,8 @@ body {
   gap: 8px;
 }
 
-.edit-button, .submit-button {
+.edit-button,
+.submit-button {
   width: 60px;
   height: 30px;
   border-radius: 0;
@@ -139,27 +150,27 @@ body {
 }
 
 .edit-fields {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    justify-content: flex-start;
-    flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: flex-start;
+  flex-grow: 1;
 }
 
 .edit-rating-field {
-    display: flex;
-    gap: 5px;
-    align-items: center;
+  display: flex;
+  gap: 5px;
+  align-items: center;
 }
 
 .edit-notes-field {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 
 h3 {
-    margin: 0 0 0 0;
+  margin: 0 0 0 0;
 }
 
 .edit-rating {
@@ -167,8 +178,166 @@ h3 {
 }
 
 .edit-notes {
-    max-width: 680px;
-    height: 150px;
+  max-width: 680px;
+  height: 150px;
 }
 
+input,
+textarea {
+  border: 1px solid #231900;
+  resize: none;
+  background-color: #ffffff;
+  color: #231900;
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: normal;
+  padding-left: 8px;
+}
 
+input:focus,
+textarea:focus {
+  outline: 1.5px solid #231900;
+}
+
+input {
+  display: flex;
+  justify-content: center;
+}
+
+.edit-buttons {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:visited {
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+    border: none;
+    background-color:#231900;
+    height: 2px;
+    width: 100%;
+}
+
+footer {
+    background-color:#231900;
+    color:#ffffff;
+    width: 100%;
+    margin-top: 30px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+    padding-left: 30px;
+    padding-right: 0px;
+}
+
+/* NEW SECTION */
+
+.new-form {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: repeat(5, 1fr) 0.5fr;
+    grid-template-areas:
+        "title notes"
+        "author notes"
+        "rating notes"
+        "date notes"
+        "isbn notes"
+        ". submit";
+    gap: 1rem;
+}
+
+.new-form > * {
+    min-width: 0;
+}
+
+.new-form-header {
+    grid-area: header;
+    margin: 0px;
+}
+
+.new-input-notes {
+    grid-area: notes;
+    display: flex;
+    flex-direction: column;
+}
+
+.new-input-title {
+    grid-area: title;
+}
+
+.new-input-author {
+    grid-area: author;
+}
+
+.new-input-date {
+    grid-area: date;
+}
+
+.new-input-rating {
+    grid-area: rating;
+}
+
+.new-input-isbn {
+    grid-area: isbn;
+}
+
+.new-input-submit {
+    grid-area: submit;
+    justify-self: end;
+}
+
+.new-input-title > *,
+.new-input-author > *,
+.new-input-date > *,
+.new-input-rating > *,
+.new-input-isbn > * {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.new-notes {
+    height: 100%;
+}
+
+.submit-button {
+  width: 90px;
+  height: 45px;
+  border-radius: 0;
+  background-color: #ffcc00;
+  color: #231900;
+  border: none;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.new-date-picker {
+    width: 100%;
+}
+
+.new-input-section {
+    display:flex;
+}
+
+.new-input-fields input {
+    width: 100%;
+    padding-right: 0px;
+}
+
+.new-input-fields {
+    box-sizing: border-box;
+}

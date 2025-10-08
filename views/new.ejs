@@ -1,12 +1,40 @@
 <%- include("partials/header.ejs") %>
-    <form method="post" action="/new">
-      <label for="title">Book Title:</label>
-      <input type="text" name="title" required/>
-      <label for="rating">Rating:</label>
-      <input type="text" name="rating" required />
-      <label for="notes">Notes:</label>
-      <textarea name="notes" required></textarea>
-      <button type="submit">Submit</button>
+    <hr>
+      <h1 class="new-form-header">New Book</h1>
+    <form class="new-form" method="post" action="/new">
+      <div class="new-input-title">
+        <label for="title">Book Title:</label>
+        <input type="text" name="title" required/>
+      </div>
+      <div class="new-input-author">
+        <label for="author">Author:</label>
+        <input type="text" name="author" required/>
+      </div>
+      <div class="new-input-rating">
+        <label for="rating">Rating:</label>
+        <input
+          type="number"
+          name="rating"
+          min="0"
+          max="5"
+          step="0.1"
+          placeholder="0.0 – 5.0"
+          required
+        />
+      </div>
+      <div class="new-input-date">
+        <label for="date">Date Read:</label>
+        <input class="new-date-picker" type="date" name="date" min="2018-01-01" max="2030-01-01" required/>
+      </div>
+      <div class="new-input-isbn">
+        <label for="isbn">ISBN:</label>
+        <input type="text" name="isbn" required/>
+      </div>
+      <div class="new-input-notes">
+        <label for="notes">Notes:</label>
+        <textarea class="new-notes" name="notes" required></textarea>
+      </div>
+      <button class="submit-button new-input-submit" type="submit">Submit</button>
     </form>
   </body>
 </html>

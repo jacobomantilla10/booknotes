@@ -55,7 +55,7 @@ app.get("/", async (req, res) => {
     }))
   );
   res.render("index.ejs", {
-    books: books,
+    books: booksWithCovers,
   });
 });
 
@@ -65,11 +65,14 @@ app.get("/new", async (req, res) => {
 
 app.post("/new", async (req, res) => {
   const title = req.body.title;
+  const author = req.body.author;
+  const date = req.body.date;
+  const isbn = req.body.isbn;
   const rating = parseFloat(req.body.rating);
   const notes = req.body.notes;
   await db.query(
-    "INSERT INTO books (title, rating, notes) VALUES ($1, $2, $3)",
-    [title, rating, notes]
+    "INSERT INTO books (title, rating, notes, isbn, author, date_read) VALUES ($1, $2, $3, $4, $5, $6)",
+    [title, rating, notes, isbn, author, date]
   );
   res.redirect("/");
 });
